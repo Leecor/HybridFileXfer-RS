@@ -9,7 +9,7 @@ HybridFileXfer 的 PC 客户端，用 Rust 复刻原 Java 实现（`Main.java` �
 
 本项目主要为探索本地部署 LLM 模型的能力边界而进行；开发背景、开发方式、硬件与运行环境详见[开发者小记](doc/开发者小记.md)。
 
-> **上游项目**：[weixiansen574/HybridFileXfer](https://github.com/weixiansen574/HybridFileXfer)（GPL-3.0）。本 Rust 版为其 PC 端（`Main.java` 及配套类）的忠实复刻，属衍生作品；许可详见下文「八、许可」。
+> **上游项目**：[weixiansen574/HybridFileXfer](https://github.com/weixiansen574/HybridFileXfer)（GPL-3.0）。本 Rust 版为其 PC 端（`Main.java` 及配套类）的重构。
 
 ---
 
