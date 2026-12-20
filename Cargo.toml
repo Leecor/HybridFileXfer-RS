@@ -1,0 +1,18 @@
+[package]
+name = "hybrid-filexfer-rs"
+version = "3.0.1"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[[bin]]
+name = "HybridFileXfer-RS"
+path = "src/main.rs"
+
+[dependencies]
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_System_Console",
+    "Win32_System_SystemInformation",
+    "Win32_Storage_FileSystem",
+] }
