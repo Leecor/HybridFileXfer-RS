@@ -9,7 +9,8 @@ HybridFileXfer 的 PC 客户端，用 Rust 复刻原 Java 实现（`Main.java` �
 
 本项目主要为探索本地部署 LLM 模型的能力边界而进行；开发背景、开发方式、硬件与运行环境详见[开发者小记](doc/开发者小记.md)。
 
-> **上游项目**：[weixiansen574/HybridFileXfer](https://github.com/weixiansen574/HybridFileXfer)（GPL-3.0）。本 Rust 版为其 PC 端（`Main.java` 及配套类）的重构。
+> **上游项目**：[weixiansen574/HybridFileXfer](https://github.com/weixiansen574/HybridFileXfer)（GPL-3.0）。本 Rust 版为其 PC 端（`Main.java` 及配套类）的重构；
+> **Android 客户端直接使用上游项目发布的应用**（APK），从上游 [Releases 页面](https://github.com/weixiansen574/HybridFileXfer/releases) 下载（最新版 v3.0.0，含 `app-release.apk`）。
 
 ---
 
@@ -109,6 +110,8 @@ adb 查找顺序：
 
 含义：**升级协议版本时，PC 端与 Android 端必须同步升级**，否则无法互连。
 当前两端均为 `300`，可直接互通。
+
+Android 客户端 APK 取自上游项目发布页：<https://github.com/weixiansen574/HybridFileXfer/releases>
 
 ---
 
